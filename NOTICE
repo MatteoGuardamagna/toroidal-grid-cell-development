@@ -1,0 +1,29 @@
+Copyright 2026 the authors of "Toroidal topology of grid-cell activity precedes
+spatial navigation during development" (Guardamagna, Hermansen, Carpenter,
+Lykken, Dunn, Moser & Moser).
+
+Original code in this repository is licensed under the Apache License,
+Version 2.0 (see LICENSE).
+
+Third-party code
+----------------
+The following are NOT distributed in this repository and are NOT covered by the
+license above. Obtain them from their authors and comply with their licenses:
+
+  - permutationTest.m (L. R. Krol), GPL-3.0
+    https://github.com/lrkrol/permutationTest
+  - STTC / "SUA analysis" routines (getSTTC.m etc.), HanganuOpatzToolbox, GPL-3.0
+    https://github.com/OpatzLab/HanganuOpatzToolbox
+    (STTC method: Cutts & Eglen, J. Neurosci. 2014)
+  - clustered-markov (spectral clustering), used by python/clustering_and_TDA/saveclusters.m
+    https://github.com/smpcole/clustered-markov
+  - Python dependencies (ripser, giotto-tda, umap-learn, etc.), installed separately.
+
+Files in matlab/utils/xcorr/ (cross-correlogram routines and C sources that
+credit MClust) are based on third-party or lab-shared code. They are included
+for reproducibility only; they remain under their original terms, and no
+license is granted by this repository for any portion that is not the
+authors' own.
+
+NO WARRANTY: provided "AS IS", for research use, without warranty of any kind
+(see Apache-2.0 sections 7 and 8). Not for clinical or diagnostic use.
