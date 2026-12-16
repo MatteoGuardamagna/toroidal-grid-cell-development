@@ -1,0 +1,73 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Code for: Toroidal topology of grid-cell activity precedes spatial navigation during development"
+type: software
+repository-code: "https://github.com/MatteoGuardamagna/toroidal-grid-cell-development"
+doi: "10.5281/zenodo.25245975"
+# license: TODO (SPDX id, e.g. MIT) -- must match the repo license
+authors:
+  - family-names: Guardamagna
+    given-names: Matteo
+    orcid: "https://orcid.org/0000-0002-5213-3863"
+    affiliation: "Kavli Institute for Systems Neuroscience and Centre for Algorithms in the Cortex, Norwegian University of Science and Technology, NO-7491 Trondheim, Norway"
+  - family-names: Hermansen
+    given-names: Erik
+    orcid: "https://orcid.org/0000-0001-9624-4349"
+    affiliation: "Department of Mathematical Sciences, Norwegian University of Science and Technology, Trondheim, Norway"
+  - family-names: Carpenter
+    given-names: Jordan
+    orcid: "https://orcid.org/0009-0006-4334-4980"
+    affiliation: "Kavli Institute for Systems Neuroscience and Centre for Algorithms in the Cortex, Norwegian University of Science and Technology, NO-7491 Trondheim, Norway"
+  - family-names: Lykken
+    given-names: Christine M.
+    orcid: "https://orcid.org/0000-0003-2107-807X"
+    affiliation: "Kavli Institute for Systems Neuroscience and Centre for Algorithms in the Cortex, Norwegian University of Science and Technology, NO-7491 Trondheim, Norway"
+  - family-names: Dunn
+    given-names: Benjamin A.
+    orcid: "https://orcid.org/0000-0002-3287-4744"
+    affiliation: "Department of Mathematical Sciences, Norwegian University of Science and Technology, Trondheim, Norway"
+  - family-names: Moser
+    given-names: Edvard I.
+    orcid: "https://orcid.org/0000-0003-0226-5566"
+    affiliation: "Kavli Institute for Systems Neuroscience and Centre for Algorithms in the Cortex, Norwegian University of Science and Technology, NO-7491 Trondheim, Norway"
+  - family-names: Moser
+    given-names: May-Britt
+    orcid: "https://orcid.org/0000-0001-7884-3049"
+    affiliation: "Kavli Institute for Systems Neuroscience and Centre for Algorithms in the Cortex, Norwegian University of Science and Technology, NO-7491 Trondheim, Norway"
+preferred-citation:
+  type: article
+  title: "Toroidal topology of grid-cell activity precedes spatial navigation during development"
+  journal: "bioRxiv"
+  year: 2026
+  doi: "10.64898/2026.03.10.710908"
+  url: "https://www.biorxiv.org/content/10.64898/2026.03.10.710908v1"
+  status: preprint
+  authors:
+  - family-names: Guardamagna
+    given-names: Matteo
+    orcid: "https://orcid.org/0000-0002-5213-3863"
+    affiliation: "Kavli Institute for Systems Neuroscience and Centre for Algorithms in the Cortex, Norwegian University of Science and Technology, NO-7491 Trondheim, Norway"
+  - family-names: Hermansen
+    given-names: Erik
+    orcid: "https://orcid.org/0000-0001-9624-4349"
+    affiliation: "Department of Mathematical Sciences, Norwegian University of Science and Technology, Trondheim, Norway"
+  - family-names: Carpenter
+    given-names: Jordan
+    orcid: "https://orcid.org/0009-0006-4334-4980"
+    affiliation: "Kavli Institute for Systems Neuroscience and Centre for Algorithms in the Cortex, Norwegian University of Science and Technology, NO-7491 Trondheim, Norway"
+  - family-names: Lykken
+    given-names: Christine M.
+    orcid: "https://orcid.org/0000-0003-2107-807X"
+    affiliation: "Kavli Institute for Systems Neuroscience and Centre for Algorithms in the Cortex, Norwegian University of Science and Technology, NO-7491 Trondheim, Norway"
+  - family-names: Dunn
+    given-names: Benjamin A.
+    orcid: "https://orcid.org/0000-0002-3287-4744"
+    affiliation: "Department of Mathematical Sciences, Norwegian University of Science and Technology, Trondheim, Norway"
+  - family-names: Moser
+    given-names: Edvard I.
+    orcid: "https://orcid.org/0000-0003-0226-5566"
+    affiliation: "Kavli Institute for Systems Neuroscience and Centre for Algorithms in the Cortex, Norwegian University of Science and Technology, NO-7491 Trondheim, Norway"
+  - family-names: Moser
+    given-names: May-Britt
+    orcid: "https://orcid.org/0000-0001-7884-3049"
+    affiliation: "Kavli Institute for Systems Neuroscience and Centre for Algorithms in the Cortex, Norwegian University of Science and Technology, NO-7491 Trondheim, Norway"
