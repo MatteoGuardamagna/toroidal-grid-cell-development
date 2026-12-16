@@ -1,7 +1,8 @@
 # Toroidal topology of grid-cell activity precedes spatial navigation during development
 
 Analysis code for Guardamagna, Hermansen, Carpenter, Lykken, Dunn, Moser & Moser
-([bioRxiv 2026.03.10.710908](https://www.biorxiv.org/content/10.64898/2026.03.10.710908v1)).
+([bioRxiv 2026.03.10.710908](https://www.biorxiv.org/content/10.64898/2026.03.10.710908v1)).'
+Contributors Matteo Guardamagna (guardamagnamatteo@gmail.com), Erik Hermansen (erik.hermansen@ntnu.no) and Jordan Carpenter (jordan.carpenter@ntnu.no)
 
 
 ## Contents
