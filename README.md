@@ -42,6 +42,9 @@ Python: run scripts from inside their own folder.
 ```
 pip install numpy scipy scikit-learn pandas matplotlib statsmodels numba ripser persim gudhi giotto-tda dreimac kneed umap-learn torch
 ```
+Caveats: 
+HD binning is either 10 bins, 0.1 rad gaussian smoothing, or 30 bins with 0.05 smoothing. 
+Util "CircCoordLn" can be found at: https://github.com/erikher
 
 The simulation code in `model_recovery_analysis/` needs only numpy, scipy, scikit-learn, matplotlib and ripser.
 
